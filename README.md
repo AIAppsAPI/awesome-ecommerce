@@ -106,6 +106,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [Tidio](https://www.tidio.com/) - Free live chat and chatbot for ecommerce customer service.
 - [Freshdesk](https://freshdesk.com/) - Customer support helpdesk with a free plan for up to 10 agents.
 - [Hotjar](https://www.hotjar.com/) - Free heatmaps and session recordings to understand customer behavior.
+- [ReplicaChina](https://replicachina.com/) - Free AI photo and keyword search tool for finding China suppliers from product photos or screenshots, showing indicative USD/EUR price ranges and free WhatsApp supplier contacts.
 
 ### Guides
 
