@@ -131,6 +131,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [ZipBooks](https://zipbooks.com/) - Free cloud accounting with invoicing and time tracking.
 - [SBA Lender Match](https://www.sba.gov/funding-programs/loans/lender-match) - Free government tool to match small businesses with lenders.
 - [Grants.gov](https://www.grants.gov/) - Search and apply for federal business grants.
+- [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) - Free browser calculator for estimating eBay selling fees, net profit, and break-even price in the US, UK, and Germany.
 
 ### Guides
 
