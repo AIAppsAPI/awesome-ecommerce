@@ -165,6 +165,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [Small Business Legal](https://www.afcommerce.com/business-legal/) - Business structures, contracts, trademarks, and compliance.
 - [Hiring and Team Building](https://www.afcommerce.com/hiring/) - When to hire, where to find talent, and managing remote teams.
 - [AI Tools for Business](https://www.afcommerce.com/ai-tools/) - Using AI to automate, create content, and run your business faster.
+- [Branded AI media workspace guide (Chinese)](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) - Free guide for scoping product visuals, validating a sample poster and tracking costs on a simulated order.
 - [Business Software Reviews](https://www.afcommerce.com/business-software/) - Comparing tools for project management, CRM, and productivity.
 
 ## Career and Income
