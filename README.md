@@ -131,6 +131,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [ZipBooks](https://zipbooks.com/) - Free cloud accounting with invoicing and time tracking.
 - [SBA Lender Match](https://www.sba.gov/funding-programs/loans/lender-match) - Free government tool to match small businesses with lenders.
 - [Grants.gov](https://www.grants.gov/) - Search and apply for federal business grants.
+- [Basket Replay](https://basket-replay-lab-a71c.lemoncoke07.workers.dev/) - Compare discounts and free shipping against past orders to calculate break-even sales volume.
 
 ### Guides
 
