@@ -131,6 +131,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [ZipBooks](https://zipbooks.com/) - Free cloud accounting with invoicing and time tracking.
 - [SBA Lender Match](https://www.sba.gov/funding-programs/loans/lender-match) - Free government tool to match small businesses with lenders.
 - [Grants.gov](https://www.grants.gov/) - Search and apply for federal business grants.
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even price per sale. No sign-up.
 
 ### Guides
 
