@@ -130,6 +130,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [Mercury](https://mercury.com/) - Free startup banking with built-in bookkeeping tools.
 - [ZipBooks](https://zipbooks.com/) - Free cloud accounting with invoicing and time tracking.
 - [SBA Lender Match](https://www.sba.gov/funding-programs/loans/lender-match) - Free government tool to match small businesses with lenders.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Free calculator for Whatnot sellers: commission by category and sales tier, payment processing, payout and break-even price. No sign-up.
 - [Grants.gov](https://www.grants.gov/) - Search and apply for federal business grants.
 
 ### Guides
