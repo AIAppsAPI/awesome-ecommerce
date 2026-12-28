@@ -106,6 +106,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [Tidio](https://www.tidio.com/) - Free live chat and chatbot for ecommerce customer service.
 - [Freshdesk](https://freshdesk.com/) - Customer support helpdesk with a free plan for up to 10 agents.
 - [Hotjar](https://www.hotjar.com/) - Free heatmaps and session recordings to understand customer behavior.
+- [Order Split](https://order-split.prodbysilky.chatgpt.site/invoice-check/) - Match supplier invoices against purchase orders and delivery records from CSV files in your browser.
 
 ### Guides
 
