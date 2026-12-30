@@ -106,6 +106,7 @@ Guides are provided by [AFCommerce](https://www.afcommerce.com/), which has been
 - [Tidio](https://www.tidio.com/) - Free live chat and chatbot for ecommerce customer service.
 - [Freshdesk](https://freshdesk.com/) - Customer support helpdesk with a free plan for up to 10 agents.
 - [Hotjar](https://www.hotjar.com/) - Free heatmaps and session recordings to understand customer behavior.
+- [PairBeforePost](https://pairbeforepost.comet-mink-8698.chatgpt.site/) - Checks handwritten parcel codes against shipping labels, free for three parcels per batch.
 
 ### Guides
 
